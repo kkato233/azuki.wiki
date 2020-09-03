@@ -1,1 +1,2 @@
-Welcome to the azuki wiki!
+### ビルド手順
+ビルド手順 [[Build]]
