@@ -7,7 +7,7 @@
 dotnet new winforms
 dotnet add package Azuki -s https://nuget.pkg.github.com/kkato233/index.json
 ```
-をすると プロジェクトの参照するパッケージに Azuki.Core が追加される。
+をすると プロジェクトの参照するパッケージに Azuki が追加される。
 
 しかし、それを別のパソコンに持っていくとビルドに失敗する。
 `nuget.config`
