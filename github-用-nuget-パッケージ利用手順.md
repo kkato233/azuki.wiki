@@ -5,7 +5,7 @@
 
 ```
 dotnet new winforms
-dotnet add package Azuki.Core -s https://nuget.pkg.github.com/kkato233/index.json
+dotnet add package Azuki -s https://nuget.pkg.github.com/kkato233/index.json
 ```
 をすると プロジェクトの参照するパッケージに Azuki.Core が追加される。
 
